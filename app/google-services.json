@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1068687022029",
+    "project_id": "homeplate-66555",
+    "storage_bucket": "homeplate-66555.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1068687022029:android:95733c82726012f3c3d684",
+        "android_client_info": {
+          "package_name": "com.homeplate.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrs6Hv0necuFthXb-2zrKy7zLbaQq-ueA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

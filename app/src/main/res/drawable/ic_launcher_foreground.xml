@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple plate circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,27 A27,27 0 1,1 54,81 A27,27 0 1,1 54,27z" />
+    <path
+        android:fillColor="#E8763A"
+        android:pathData="M54,33 A21,21 0 1,1 54,75 A21,21 0 1,1 54,33z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,39 A15,15 0 1,1 54,69 A15,15 0 1,1 54,39z" />
+</vector>

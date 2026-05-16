@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">HomePlate</string>
+    <string name="tagline">Cook with what you already have.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_pantry">Pantry</string>
+    <string name="nav_community">Community</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Auth -->
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="hint_name">Display Name</string>
+    <string name="btn_login">Log In</string>
+    <string name="btn_signup">Sign Up</string>
+    <string name="toggle_to_signup">Don\'t have an account? Sign Up</string>
+    <string name="toggle_to_login">Already have an account? Log In</string>
+    <string name="error_empty_fields">Please fill in all fields</string>
+    <string name="error_passwords_mismatch">Passwords do not match</string>
+    <string name="error_short_password">Password must be at least 6 characters</string>
+    <string name="error_invalid_email">Please enter a valid email</string>
+</resources>

@@ -1,0 +1,16 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+/.kotlin
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Planning docs and course materials (not part of the code repo)
+*.docx
+*.pptx
+/רעיונות לפרויקטים.pdf

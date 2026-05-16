@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#E8763A</color>
+    <color name="primary_container">#FFDBCB</color>
+    <color name="secondary">#6B7B52</color>
+    <color name="secondary_container">#F0F1D2</color>
+    <color name="background">#FFFBFF</color>
+    <color name="on_background">#201A17</color>
+    <color name="surface">#FFFBFF</color>
+    <color name="on_surface">#201A17</color>
+
+    <color name="overlay_scrim_50">#80000000</color>
+    <color name="overlay_scrim_30">#4D000000</color>
+    <color name="surface_variant">#F5EFE9</color>
+    <color name="on_surface_variant">#5A4F44</color>
+    <color name="divider">#EDE5DD</color>
+
+    <color name="cook_mode_background">#FFF8F0</color>
+    <color name="dot_inactive">#E0D6CC</color>
+</resources>

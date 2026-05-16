@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/hero_band_bg">
+
+    <!-- EYEBROW LABEL -->
+    <TextView
+        android:id="@+id/text_eyebrow"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="48dp"
+        android:alpha="0.75"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.2"
+        android:text="TODAY'S MENU"
+        android:textColor="@color/white"
+        android:textSize="11sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- HERO TITLE on the gradient band -->
+    <TextView
+        android:id="@+id/text_welcome"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginEnd="24dp"
+        android:fontFamily="serif"
+        android:text="Recipe Suggestions"
+        android:textColor="@color/white"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/text_eyebrow" />
+
+    <TextView
+        android:id="@+id/text_subtitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginEnd="24dp"
+        android:alpha="0.85"
+        android:text="Based on your pantry ingredients"
+        android:textColor="@color/white"
+        android:textSize="13sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/text_welcome" />
+
+    <!-- CONTENT SURFACE (white card with rounded top, overlaps the band) -->
+    <View
+        android:id="@+id/content_surface"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/content_surface_bg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/text_subtitle"
+        android:layout_marginTop="28dp" />
+
+    <ProgressBar
+        android:id="@+id/progress_bar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/content_surface"
+        app:layout_constraintEnd_toEndOf="@id/content_surface"
+        app:layout_constraintStart_toStartOf="@id/content_surface"
+        app:layout_constraintTop_toTopOf="@id/content_surface" />
+
+    <TextView
+        android:id="@+id/text_empty"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add ingredients to your pantry\nto get recipe suggestions!"
+        android:textAlignment="center"
+        android:textColor="@color/on_background"
+        android:textSize="16sp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/content_surface"
+        app:layout_constraintEnd_toEndOf="@id/content_surface"
+        app:layout_constraintStart_toStartOf="@id/content_surface"
+        app:layout_constraintTop_toTopOf="@id/content_surface" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_recipes"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:paddingTop="20dp"
+        android:paddingBottom="16dp"
+        app:layout_constraintBottom_toBottomOf="@id/content_surface"
+        app:layout_constraintEnd_toEndOf="@id/content_surface"
+        app:layout_constraintStart_toStartOf="@id/content_surface"
+        app:layout_constraintTop_toTopOf="@id/content_surface" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

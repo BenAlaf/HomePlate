@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_login">
+
+    <fragment
+        android:id="@+id/nav_login"
+        android:name="com.homeplate.app.ui.auth.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+
+        <action
+            android:id="@+id/action_login_to_home"
+            app:destination="@id/nav_home"
+            app:popUpTo="@id/nav_login"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.homeplate.app.ui.home.HomeFragment"
+        android:label="@string/nav_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/nav_pantry"
+        android:name="com.homeplate.app.ui.pantry.PantryFragment"
+        android:label="@string/nav_pantry"
+        tools:layout="@layout/fragment_pantry" />
+
+    <fragment
+        android:id="@+id/nav_community"
+        android:name="com.homeplate.app.ui.community.CommunityFragment"
+        android:label="@string/nav_community"
+        tools:layout="@layout/fragment_community" />
+
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="com.homeplate.app.ui.profile.ProfileFragment"
+        android:label="@string/nav_profile"
+        tools:layout="@layout/fragment_profile" />
+
+    <fragment
+        android:id="@+id/nav_recipe_detail"
+        android:name="com.homeplate.app.ui.recipe.RecipeDetailFragment"
+        android:label="Recipe"
+        tools:layout="@layout/fragment_recipe_detail">
+
+        <argument
+            android:name="recipeId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_cook_mode"
+        android:name="com.homeplate.app.ui.recipe.CookModeFragment"
+        android:label="Cook Mode"
+        tools:layout="@layout/fragment_cook_mode">
+
+        <argument
+            android:name="recipeId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_upload_recipe"
+        android:name="com.homeplate.app.ui.community.UploadRecipeFragment"
+        android:label="Share Recipe"
+        tools:layout="@layout/fragment_upload_recipe" />
+
+</navigation>
